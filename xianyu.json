@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Microck/xianyu-cli/releases/download/v0.1.0/xianyu_0.1.0_windows_amd64.zip",
+            "bin": [
+                "xianyu.exe"
+            ],
+            "hash": "5a2c32b08540785e00551659c32a5e7287bd59bd82cfe2fae2269262198d60a3"
+        },
+        "arm64": {
+            "url": "https://github.com/Microck/xianyu-cli/releases/download/v0.1.0/xianyu_0.1.0_windows_arm64.zip",
+            "bin": [
+                "xianyu.exe"
+            ],
+            "hash": "c7c7c8f1aa015e89075d29de302db5a289287a350b6a3618519630cf01a56164"
+        }
+    },
+    "homepage": "https://github.com/Microck/xianyu-cli",
+    "license": "MIT",
+    "description": "Terminal CLI for Xianyu (Goofish)"
+}
