@@ -1,22 +1,22 @@
 {
-    "version": "0.1.1",
+    "version": "0.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Microck/elevenlabs-web-cli/releases/download/v0.1.1/elevenlabs_0.1.1_windows_amd64.zip",
+            "url": "https://github.com/Microck/elevenlabs-cli/releases/download/v0.2.0/elevenlabs_0.2.0_windows_amd64.zip",
             "bin": [
                 "elevenlabs.exe"
             ],
-            "hash": "ddd8a2fa6cf3b051a6690953eec66b4b43d9213f3841700431032a574d313043"
+            "hash": "0d467a9eb3bf0ed1604e0764dddba9b081d1599de8ded24188ac1087d5905613"
         },
         "arm64": {
-            "url": "https://github.com/Microck/elevenlabs-web-cli/releases/download/v0.1.1/elevenlabs_0.1.1_windows_arm64.zip",
+            "url": "https://github.com/Microck/elevenlabs-cli/releases/download/v0.2.0/elevenlabs_0.2.0_windows_arm64.zip",
             "bin": [
                 "elevenlabs.exe"
             ],
-            "hash": "6c5bfca07ad1e7f2273a7defd10830fc2719778fc7d50216e36fbd4488968c1d"
+            "hash": "7d0cffd7779495f24f655af57a89d5ae0e92c2453179482e2a0f8ed28a3d7b6a"
         }
     },
-    "homepage": "https://github.com/Microck/elevenlabs-web-cli",
+    "homepage": "https://github.com/Microck/elevenlabs-cli",
     "license": "MIT",
     "description": "Terminal CLI for ElevenLabs"
 }
